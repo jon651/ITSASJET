@@ -1,0 +1,33 @@
+h1 {
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+form {
+    width: 300px;
+    margin: 40px auto;
+    padding: 15px;
+    background: rgb(255, 255, 255);
+    border: 1px solid #ccc;   /* el cuadrado */
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    margin-top: 5px;
+    padding: 6px;
+}
+
+button {
+    background: #444;
+    color: white;
+    border: none;
+}

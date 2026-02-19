@@ -1,0 +1,4 @@
+Eneko,pescador@email.com,pescador
+Julian,lara@email.com,lara
+Erlantz,gutierrez@email.com,Gutierrez
+Jon,odriozola@email.com,odriozola
